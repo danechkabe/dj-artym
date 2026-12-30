@@ -1,0 +1,89 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>DJ Artym, танцюючий діджей зі Львова</title><meta name="description" content="Дві пісні, які не мали зустрітись. Машапи й танці на вашій події.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--a:#1746d8;--b:#c9341b;--ink:#0d0b12;--pink:#ff2f8f;--cream:#fff3dc;--x:50%}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--ink);color:var(--cream);font:400 18px/1.5 "Golos Text",sans-serif;overflow-x:hidden}
+h1,h2,.d{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.02}a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+/* перший екран: два кадри однієї кімнати, межа = кросфейдер */
+.mix{position:relative;min-height:100svh;display:grid;grid-template-rows:1fr auto;overflow:hidden;background:#000}
+.side{position:absolute;inset:0;overflow:hidden}.side img{position:absolute;inset:0;width:100%;height:72%;object-fit:cover;object-position:50% 40%}
+.side::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,var(--c) 52%)}
+.A{--c:var(--a);clip-path:inset(0 calc(100% - var(--x)) 0 0)}.B{--c:var(--b);clip-path:inset(0 0 0 var(--x))}
+.song{z-index:1;position:absolute;text-shadow:0 4px 30px #0006;left:0;right:0;bottom:318px;text-align:center;font-size:clamp(44px,13.6vw,190px);padding:0 10px;text-wrap:balance;letter-spacing:-.02em}
+.pair{font-weight:600;text-align:center;background:#0d0b12;padding:8px 14px;justify-self:center;border-radius:6px}
+.cut{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--cream)}
+.who{position:relative;z-index:2;padding:18px 20px;display:flex;justify-content:space-between;align-items:start;font-weight:600;text-shadow:0 1px 12px #0009}
+.who b{font:400 26px "Dela Gothic One"}
+.deck{position:relative;z-index:2;padding:0 20px 26px;display:grid;gap:14px;max-width:900px;width:100%;margin:auto auto 0}
+.jogs{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.jog{width:84px;height:84px;border-radius:50%;background:repeating-radial-gradient(#17141d 0 3px,#241f2d 3px 4px);border:3px solid #000;position:relative;flex:none}
+.jog::before{content:"";position:absolute;inset:32%;border-radius:50%;background:var(--pink)}.jog::after{content:"";position:absolute;left:50%;top:4px;width:4px;height:20px;margin-left:-2px;background:var(--cream)}
+.on .jog{animation:s 1.8s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+.play{flex:1;min-height:58px;border:0;border-radius:10px;background:var(--cream);color:var(--ink);font-weight:600;cursor:pointer}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:56px;background:linear-gradient(#000,#000) center/100% 8px no-repeat;cursor:grab;touch-action:pan-y;margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:56px;border-radius:7px;border:0;background:linear-gradient(90deg,#d9cfbd 0 45%,var(--pink) 45% 55%,#d9cfbd 55%);box-shadow:0 5px 14px #0008}
+input[type=range]::-moz-range-thumb{width:46px;height:56px;border-radius:7px;border:0;background:linear-gradient(90deg,#d9cfbd 0 45%,var(--pink) 45% 55%,#d9cfbd 55%)}
+.row{display:flex;justify-content:space-between;gap:14px;align-items:center}.row a,.row button{min-height:44px;background:none;border:0;text-decoration:underline;text-underline-offset:5px;cursor:pointer;display:flex;align-items:center;padding:0}
+/* платівки */
+.crate{padding:90px 0 70px;background:var(--cream);color:var(--ink)}.w{max-width:1180px;margin:auto;padding:0 20px}
+h2{font-size:clamp(38px,8vw,92px);letter-spacing:-.02em;text-wrap:balance}
+.rec{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:17px 20px;border-top:3px solid var(--ink);text-decoration:none;background:linear-gradient(90deg,var(--ca) 0 50%,var(--cb) 50%) 50%/0 100% no-repeat;transition:background-size .35s;color:var(--ink);font:400 clamp(17px,4.4vw,38px)/1.1 "Dela Gothic One"}
+.rec:last-child{border-bottom:3px solid}.rec i{font-style:normal;color:var(--pink);font-size:1.3em}.rec span:last-child{text-align:right}
+.rec:hover i,.rec:active i,.rec.see i{color:#fff}.rec:hover,.rec:active,.rec.see{background-size:100% 100%;color:#fff}.crate .w p{margin:18px 0 38px;max-width:32em}
+/* день у чотирьох місцях */
+.day{padding:90px 0 0;background:linear-gradient(#ffd23c,#ff6a2b 38%,#a1175f 68%,#0d0b12)}.day h2{color:var(--ink)}
+.stop{display:grid;grid-template-columns:repeat(12,1fr);align-items:end;margin-top:54px;column-gap:24px}.stop figure{grid-column:1/11;margin-left:-20px}.stop:nth-child(odd) figure{grid-column:3/13;margin:0 -20px 0 0}
+.stop img{width:100%;display:block;height:min(118vw,620px);object-fit:cover}.stop figcaption{font:400 clamp(34px,9vw,84px)/1 "Dela Gothic One";margin-top:-.55em;position:relative;padding:0 20px}.stop p{padding:12px 0 0;max-width:26em}
+/* замовлення */
+.make{padding:110px 0 0;background:var(--ink)}.make form{display:grid;gap:26px;margin-top:34px}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}legend,label span{font-weight:600;margin-bottom:10px;display:block}
+fieldset label{cursor:pointer}fieldset input{position:absolute;opacity:0}fieldset label b{display:block;padding:12px 18px;border:2px solid #ffffff55;font-weight:600;border-radius:6px}
+fieldset input:checked+b{background:var(--pink);border-color:var(--pink);color:#160510}fieldset input:focus-visible+b{outline:3px solid var(--cream)}
+.two{display:grid;gap:14px}.two input,.date{width:100%;padding:16px;border:0;border-bottom:3px solid;background:#1d1926;font-size:19px;border-radius:0;color-scheme:dark}.two label:first-child input{border-color:#4d74ff}.two label:last-child input{border-color:#ff6a3d}.two input::placeholder{color:#b8b0c6}
+.call{position:relative;margin-top:60px;background:#7c4be0;overflow:hidden}.call img{width:100%;display:block;height:min(108vw,760px);object-fit:cover;object-position:40% 30%}
+.call div{padding:26px 20px 34px;background:#d3141f;display:grid;gap:14px}.call .d{font-size:clamp(34px,9.4vw,92px)}
+.go{display:block;text-align:center;border:0;background:var(--cream);color:var(--ink);padding:20px;font-weight:600;font-size:19px;border-radius:10px;cursor:pointer;width:100%;text-decoration:none}
+.end{position:relative;min-height:92svh;display:grid;align-content:end;padding:0 20px 40px;background:linear-gradient(transparent 35%,#0d0b12 92%),url(img/last.jpg) 50% 20%/cover}.end .d{font-size:clamp(52px,16vw,200px)}
+.end p{max-width:24em;margin-bottom:16px}
+@media(min-width:900px){.side img{height:100%;object-position:50% 30%}.side::after{inset:55% 0 0}.song{font-size:8.6vw;bottom:300px;white-space:nowrap;hyphens:none}.two{grid-template-columns:1fr 1fr}.call{display:grid;grid-template-columns:1.1fr 1fr}.call div{align-content:center;padding:60px}.stop figure{margin-left:0}.stop:nth-child(odd) figure{margin:0}.stop figure{grid-column:1/8;grid-row:1}.stop:nth-child(odd) figure{grid-column:6/13}.stop>div{grid-row:1;grid-column:8/13!important}.stop:nth-child(odd)>div{grid-column:1/6!important}.stop .d{font-size:64px!important}}
+@media(prefers-reduced-motion:reduce){.on .jog{animation:none}*{transition:none!important}}
+</style></head><body>
+<section class="mix" id="mix"><div class="side A"><img id="ia" src="img/blue.jpg" alt="DJ Artym за пультом у синьому світлі"><div class="song d" id="sa">Promis&shy;cuous</div></div><div class="side B"><img id="ib" src="img/red.jpg" alt=""><div class="song d" id="sb">Твої очі ліхта&shy;рики</div></div><div class="cut"></div>
+<header class="who"><h1 style="font-size:26px;white-space:nowrap">DJ Artym</h1><span style="text-align:right">Танцюючий діджей<br>Львів</span></header>
+<div class="deck"><p class="pair" id="pair" aria-live="polite"></p><div class="jogs"><div class="jog"></div><button class="play" id="play">Увімкнути ритм</button><div class="jog"></div></div>
+<input type="range" id="x" min="0" max="100" value="50" aria-label="Кросфейдер: звести дві пісні"><div class="row"><a id="reel" target="_blank" rel="noopener">Почути цей машап</a><button id="next">Наступна пара</button></div></div></section>
+
+<section class="crate"><div class="w"><h2>Ці пісні не мали зустрітись</h2><p>Artym звів їх у машапи. Обери пару й послухай в Instagram.</p></div><div id="recs"></div></section>
+
+<section class="day"><div class="w"><h2>Де він грає</h2>
+<div class="stop"><figure><img loading="lazy" src="img/run.jpg" alt="Пульт у кузові пікапа на бруківці Львова"></figure><div style="grid-column:1/-1"><div class="d" style="font-size:clamp(34px,9vw,84px);padding:12px 0 0">З пікапа вранці</div><p>Ранкова вечірка у Львові: люди танцюють просто на бруківці.</p></div></div>
+<div class="stop"><figure><img loading="lazy" src="img/fest.jpg" alt="Натовп біля сцени просто неба ввечері"></figure><div style="grid-column:1/-1"><div class="d" style="font-size:clamp(34px,9vw,84px);padding:12px 0 0">На фестивалі</div><p>Просто неба, з червоним світлом і всіма, хто не хоче додому.</p></div></div>
+</div></section>
+
+<section class="make" id="make"><div class="w"><h2>Зведи свою ніч</h2><form id="f"><fieldset><legend>Що святкуєте?</legend><label><input type="radio" name="k" value="весілля" checked><b>Весілля</b></label><label><input type="radio" name="k" value="випускний"><b>Випускний</b></label><label><input type="radio" name="k" value="фестиваль"><b>Фестиваль</b></label><label><input type="radio" name="k" value="корпоратив"><b>Корпоратив</b></label><label><input type="radio" name="k" value="вечірку"><b>Вечірка</b></label></fieldset>
+<div class="two"><label><span>Пісня ваших батьків</span><input id="p1" placeholder="Бета-каротин" autocomplete="off"></label><label><span>Пісня ваших друзів</span><input id="p2" placeholder="Beggin" autocomplete="off"></label></div>
+<label><span>Дата</span><input class="date" type="date" id="dt"></label></form></div>
+<div class="call"><img loading="lazy" src="img/phone.jpg" alt="Artym в окулярах говорить у червону телефонну слухавку"><div><p class="d">Алло, діджей?</p><p id="msg" aria-live="polite"></p><button class="go" id="copy">Скопіювати й написати в Instagram</button><a href="https://t.me/djartymplay" target="_blank" rel="noopener">Його музика в Telegram</a></div></div></section>
+<section class="end"><p>Остання пісня кожного його виступу завжди та сама.</p><p class="d">Forever young</p></section>
+<p class="demo" style="margin:0;padding:18px 20px;background:#0d0b12;color:#fff3dc;font-size:16px;text-align:center">Демо: ідея сайту для DJ Artym. Це ще не офіційна сторінка.</p>
+<script>
+const $=i=>document.getElementById(i),P=[["Promis\u00adcuous","Твої очі ліхта\u00adрики","blue","red","#1746d8","#c9341b","DeKfm-rt3Kb"],["Voodoo People","Гоп\u2011гоп","violet","red","#5a45d6","#d84a16","Dfpjqq8NLhJ"],["Shape of My Heart","Гранули","sky","violet","#1583d6","#8a5be8","Dfkct4Et6_9"],["Beggin","Бета\u2011каротин","red","sky","#b02a18","#2f9be0","DeXPcpHNNFg"],["Innerbloom","Танець пінгвіна","blue","sky","#1a3fc0","#3aa9e8","DeMzDnutwRk"],["Bring Me to Life","Павук","violet","blue","#6b3fd0","#1c55e0","DdUhGboNNTo"],["Lasha Tumbai","Satis\u00adfaction","red","violet","#c4321c","#9462ec","DaBIrwqNmFr"]];
+let n=0,ctx,ga,gb,tm,st=0,nx=0,moved=false;const R=document.documentElement.style;
+function set(i){n=i%P.length;const p=P[n];$('sa').textContent=p[0];$('sb').textContent=p[1];$('pair').textContent=(p[0]+' × '+p[1]).replace(/\u00ad/g,'');$('ia').src=`img/${p[2]}.jpg`;$('ib').src=`img/${p[3]}.jpg`;R.setProperty('--a',p[4]);R.setProperty('--b',p[5]);$('reel').href=`https://www.instagram.com/reel/${p[6]}/`}
+function fade(v){R.setProperty('--x',v+'%');if(ctx){const t=ctx.currentTime;ga.gain.setTargetAtTime(Math.cos((v/100)*Math.PI/2),t,.03);gb.gain.setTargetAtTime(Math.sin((v/100)*Math.PI/2),t,.03)}}
+$('x').oninput=e=>{moved=true;fade(+e.target.value)};$('next').onclick=()=>set(n+1);
+P.forEach(p=>{const a=document.createElement('a');a.className='rec';a.href=`https://www.instagram.com/reel/${p[6]}/`;a.target='_blank';a.rel='noopener';a.style.cssText=`--ca:${p[4]};--cb:${p[5]}`;a.innerHTML=`<span>${p[0]}</span><i>×</i><span>${p[1]}</span>`;$('recs').append(a)});
+const io=new IntersectionObserver(E=>E.forEach(e=>e.target.classList.toggle('see',e.isIntersecting)),{rootMargin:'-47% 0px -47%'});document.querySelectorAll('.rec').forEach(r=>io.observe(r));
+/* власний ритм: зліва хаус, справа «ум-ца» з ходом баяна */
+function hit(o,t,f0,f1,d,g,type='sine'){const s=ctx.createOscillator(),v=ctx.createGain();s.type=type;s.frequency.setValueAtTime(f0,t);s.frequency.exponentialRampToValueAtTime(f1,t+d*.6);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);s.connect(v).connect(o);s.start(t);s.stop(t+d)}
+let nb;function hat(o,t,g){const s=ctx.createBufferSource(),f=ctx.createBiquadFilter(),v=ctx.createGain();s.buffer=nb;f.type='highpass';f.frequency.value=7000;v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+.06);s.connect(f).connect(v).connect(o);s.start(t);s.stop(t+.07)}
+function tick(){while(nx<ctx.currentTime+.15){const s=st%16,t=nx;if(s%4==0){hit(ga,t,150,45,.22,.8);hit(gb,t,120,60,.16,.7)}if(s%4==2){hat(ga,t,.25);[392,494,587].forEach(f=>hit(gb,t,f,f,.11,.11,'sawtooth'))}if([3,6,10,14].includes(s))hit(ga,t,98,98,.16,.22,'sawtooth');const m=[587,0,659,698,784,0,698,659,587,0,494,523,587,0,0,0][s];if(m)hit(gb,t,m,m,.13,.12,'square');st++;nx+=60/126/4}}
+$('play').onclick=()=>{if(!ctx){ctx=new(window.AudioContext||webkitAudioContext)();const o=ctx.createGain();o.gain.value=.55;o.connect(ctx.destination);ga=ctx.createGain();gb=ctx.createGain();ga.connect(o);gb.connect(o);nb=ctx.createBuffer(1,4410,44100);const d=nb.getChannelData(0);for(let i=0;i<4410;i++)d[i]=Math.random()*2-1;fade(+$('x').value)}
+if(tm){clearInterval(tm);tm=0;$('mix').classList.remove('on');$('play').textContent='Увімкнути ритм'}else{ctx.resume();nx=ctx.currentTime+.05;st=0;tm=setInterval(tick,40);$('mix').classList.add('on');$('play').textContent='Зупинити. Тепер зведи!'}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&tm)$('play').click()});
+function msg(){const k=document.querySelector('[name=k]:checked').value,a=$('p1').value.trim()||$('p1').placeholder,b=$('p2').value.trim()||$('p2').placeholder,d=$('dt').value?` ${$('dt').value.split('-').reverse().join('.')}`:'';const m=`Привіт! Хочу запросити тебе на ${k}${d}. Зведеш «${a}» і «${b}»?`;$('msg').textContent=m;return m}
+$('f').oninput=msg;msg();$('f').onsubmit=e=>e.preventDefault();$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('copy').textContent='Скопійовано. Відкриваю Instagram'}catch(e){}setTimeout(()=>open('https://ig.me/m/roman_artym_','_blank'),500)};
+set(0);let q=0;if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const t0=performance.now();(function sw(t){if(moved)return;const k=(t-t0)/1000,v=50+Math.sin(k*1.3)*Math.max(0,34-k*4);$('x').value=v;fade(v);if(k<8.5)requestAnimationFrame(sw)})(t0)}
+</script></body></html>
